@@ -1,0 +1,38 @@
+# Publish source and its build inputs only. All other workspace files are local.
+/*
+!/.gitignore
+!/README.md
+!/start_workbench.bat
+
+!/scripts/
+/scripts/**
+!/scripts/**/
+!/scripts/**/*.py
+!/scripts/**/*.ps1
+**/__pycache__/
+
+!/requirements/
+/requirements/*
+!/requirements/requirements_app.txt
+!/requirements/requirements_build.txt
+!/requirements/requirements_test.txt
+
+# Static resources read by the application packager.
+!/assets/
+/assets/*
+!/assets/luma.svg
+!/configs/
+/configs/*
+!/configs/p100s_factory_defaults.json
+!/docs/
+/docs/*
+!/docs/windows_app_quickstart.txt
+
+# Generated acquisitions, experimental evidence, packages and local tools.
+/captures/
+/experiments/
+/results/
+/archives/
+/releases/
+/.build/
+/tmp/
